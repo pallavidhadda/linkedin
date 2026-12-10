@@ -1,0 +1,5 @@
+{"slug": "example", "title": "Example post", "post_date": "2026-12-11", "tag": "OBSERVING", "format": "single image", "theme": "editorial-dark",
+ "caption": "Agents need an interface for handing work off, and most teams skip it.\n\nI keep seeing the same gap: the model is fine, the delegation step is vague. Who owns the result? What does done look like? That is a design problem before it is an AI problem.\n\nSwipe for the card. What does your handoff look like today?\n\nSource: example.com\n#ai #product",
+ "alt_text": "Dark card with the words who owns the result",
+ "sources": [{"url": "https://example.com/a", "date": "2026-12-10"}],
+ "slides": [{"kicker": "Agents", "title": "Who owns the result?", "body": "Delegation without a definition of done is just a hope."}]}
