@@ -1,0 +1,6 @@
+{
+  "editorial-dark": {"bg": "#14161A", "fg": "#F4F1EA", "accent": "#FF6B3D", "muted": "#8C909A", "font": "Inter", "note": "Trending GTM style: dark, bold type, one accent (used for agent delegation card)"},
+  "editorial-light": {"bg": "#FFF6DD", "fg": "#1B1B1B", "accent": "#D9381E", "muted": "#7A7466", "font": "Inter", "note": "Warm paper, high contrast (used for Lovable card)"},
+  "product-school": {"bg": "#0B1F3A", "fg": "#FFFFFF", "accent": "#00C2A8", "muted": "#9FB3C8", "font": "Inter", "note": "Inspired by Product School palette; no logo"},
+  "portfolio": {"bg": "#FFFFFF", "fg": "#111111", "accent": "#5B4BFF", "muted": "#6B6B6B", "font": "Inter", "note": "Last resort: Pal's portfolio theme (pallavidhadda.vercel.app); tune after checking the site"}
+}
